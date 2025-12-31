@@ -1,0 +1,528 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    height: 120vh;
+    width: 100%;
+    background-color: rosybrown;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.main {
+    height: 110vh;
+    width: 65%;
+    background-color: white;
+    border-radius: 5px;
+    
+}
+
+.main img {
+    height: 50px;
+    width: 50px;
+    border-radius: 50px;
+    margin-top: 20px;
+    margin-left: 93%;
+}
+
+.main h1 {
+    font-size: 25px;
+    color: gray;
+    margin-top: -40px;
+    margin-left: 88%;
+}
+
+.main h2 {
+    font-size: 13px;
+    color: gray;
+    left: 430px;
+    position: absolute;
+    top: 55px;
+    font-weight: 100;
+    font-family: sans-serif;
+
+}
+
+.menu {
+    height: 40px;
+    width: 150px;
+    background-color: white;
+    position: absolute;
+    top: 150px;
+    right: 260px;
+    z-index: 1;
+}
+.main h3{
+    font-size: 10px;
+    position: absolute;
+    right: 310px;
+    top: 165px;
+    z-index: 1;
+    color: gray;
+    font-family: sans-serif;
+
+}
+.main h3 span{
+    color: black;
+}
+.card {
+    height: 40px;
+    width: 200px;
+    background-color: whitesmoke;
+    margin-top: -50px;
+    margin-left: 200px;
+    border-radius: 7px;
+
+}
+
+.card-1 {
+    height: 95vh;
+    width: 50%;
+    background-color: whitesmoke;
+    position: absolute;
+    bottom: 30px;
+    left: 411px;
+    border-radius: 2px;
+}
+
+.card-1 h1 {
+    font-size: 40px;
+    margin-top: 20px;
+    margin-left: 20px;
+    font-weight: 100;
+    font-family: serif;
+    color: black;
+}
+
+.card-1 h2 {
+    font-size: 15px;
+    color: black;
+    margin-top: 20px;
+    margin-left: -400px;
+
+}
+
+.card-1 h3 {
+    font-size: 10px;
+    left: 210px;
+    border-radius: 50px;
+    top: 160px;
+    position: absolute;
+    z-index: 1;
+}
+
+
+.card-1 h3 span {
+    color: red;
+    font-size: 8px;
+}
+
+.card-2 {
+    height: 190px;
+    width: 260px;
+    background-color: #FBD9D9;
+    position: absolute;
+    left: 430px;
+    top: 250px;
+    rotate: 175deg;
+    border-radius: 10px;
+}
+
+.card-3 {
+    height: 180px;
+    width: 250px;
+    background-color: #d2c8c8;
+    position: absolute;
+    left: 425px;
+    top: 260px;
+    border-radius: 10px;
+}
+
+.card-3 h1 {
+    font-size: 12px;
+    margin-left: 20px;
+    margin-top: 20px;
+    color: black;
+}
+
+.card-3 h2 {
+    height: 60px;
+    width: 60px;
+    border-radius: 50px;
+    border: 2px solid red;
+    margin-left: -250px;
+    margin-top: -50px;
+}
+
+.card-3 img {
+    height: 140px;
+    width: 290px;
+    position: absolute;
+    right: -10px;
+    top: 20px;
+}
+
+.card-4 {
+    height: 100px;
+    width: 100px;
+    background-color: #E8E2E8;
+    position: absolute;
+    right: 430px;
+    top: 240px;
+    border-radius: 10px 0px 0px 10px;
+}
+
+.card-4 h1 {
+    font-size: 10px;
+    color: black;
+    position: absolute;
+    right: 68px;
+    top: 45px;
+}
+
+.card-4 h2 {
+    font-size: 7px;
+    color: black;
+    position: absolute;
+    top: 30px;
+    left: 6px;
+}
+
+.card-4 img {
+    position: absolute;
+    z-index: 1;
+    right: 30px;
+    height: 50px;
+    width: 50px;
+    top: 30px;
+}
+
+.card-5 {
+    height: 100px;
+    width: 150px;
+    background-color: white;
+    position: absolute;
+    right: 282px;
+    top: 240px;
+}
+
+.card-5 img {
+    height: 120px;
+    width: 170px;
+    position: absolute;
+    right: -22px;
+    z-index: 1;
+    top: -30px;
+
+}
+
+
+
+.card-6 {
+    height: 100px;
+    width: 100px;
+    background-color: #E8E2E8;
+    position: absolute;
+    right: 430px;
+    top: 350px;
+    border-radius: 10px 0px 0px 10px;
+}
+
+
+
+.card-6 h1 {
+    font-size: 10px;
+    color: black;
+    position: absolute;
+    right: 60px;
+    top: 45px;
+}
+
+.card-6 h2 {
+    font-size: 7px;
+    color: black;
+    position: absolute;
+    top: 30px;
+    left: 6px;
+}
+
+.card-6 img {
+    position: absolute;
+    z-index: 1;
+    right: 30px;
+    height: 50px;
+    width: 50px;
+    top: 30px;
+}
+
+
+
+.card-7 {
+    height: 100px;
+    width: 150px;
+    background-color: white;
+    position: absolute;
+    right: 283px;
+    top: 350px;
+}
+
+.card-7 img {
+    height: 120px;
+    width: 170px;
+    position: absolute;
+    right: -26px;
+    z-index: 1;
+    top: -35px;
+}
+.card-8{
+    height: 20px;
+    width: 90px;
+    border-radius: 10px;
+    background-color: white;
+    position: absolute;
+    top: 470px;
+    right: 405px;
+}
+
+.card-9{
+    height: 20px;
+    width: 90px;
+    border-radius: 10px;
+    background-color: white;
+    position: absolute;
+    top: 470px;
+    right: 290px;
+}
+.card-10 h1{
+    font-size: 10px;
+    position: absolute;
+    bottom: 215px;    
+    left: -25%;
+    
+    color: black;
+    z-index: 9;
+    font-weight: 100;
+}
+.card-10 h2{
+    font-size: 10px;
+    position: absolute;
+    bottom: 215px; 
+    left: 910px;
+    color: black;
+    z-index: 9;
+    font-weight: 100;
+    top: 475px;
+}
+.card-10 h3{
+    font-size: 18px;
+    color: black;
+    position: absolute;
+    left: 430px;
+    top: 460px;
+}
+.card-11{
+    height: 180px;
+    width: 190px;
+    background-color: #E0C7FF;
+    position: absolute;
+    border-radius: 10px 10px 0px 0px;
+    top: 493px;
+    left: 420px;
+}
+.card-11 h1{
+    font-size: 10px;
+    font-family: sans-serif;
+    color: rgb(53, 50, 50);
+    margin-top: 10px;
+    margin-left: 10px;
+    font-weight: 100;
+}
+.card-11 h1 span{
+    color: gray;
+}
+.card-11 h2{
+    font-size: 13px;
+    margin-top: -20px;
+    color: red;
+    margin-left: 160px;
+}
+.card-11 img{
+    height: 100px;
+    margin-top: 20px;
+    margin-left: -10px;
+}
+.card-11 h3{
+    font-size: 10px;
+    margin-top: 10px;
+    margin-left: 10px;
+    color: gray;
+    font-family: sans-serif;
+    font-weight: 100;
+}
+.card-11 h3 span{
+    color: purple;
+}
+.card-11 h4{
+    font-size: 10px;
+    color: gray;
+    font-weight: 100;
+    font-family: sans-serif;
+    margin-top: -10px;
+    margin-left: 150px;
+}
+
+.card-12{
+    height: 180px;
+    width: 190px;
+    background-color: #FFC6C7;
+    position: absolute;
+    border-radius: 10px 10px 0px 0px;
+    top: 493px;
+    left: 630px;
+}
+.card-12 h1{
+    font-size: 10px;
+    font-family: sans-serif;
+    color: rgb(53, 50, 50);
+    margin-top: 10px;
+    margin-left: 10px;
+    font-weight: 100;
+}
+.card-12 h1 span{
+    color: gray;
+}
+.card-12 h2{
+    font-size: 13px;
+    margin-top: -20px;
+    color: red;
+    margin-left: 160px;
+}
+.card-12 img{
+    height: 100px;
+    margin-top: 20px;
+    margin-left: -10px;
+}
+.card-12 h3{
+    font-size: 10px;
+    margin-top: 10px;
+    margin-left: 10px;
+    color: gray;
+    font-family: sans-serif;
+    font-weight: 100;
+}
+.card-12 h3 span{
+    color: purple;
+}
+.card-12 h4{
+    font-size: 10px;
+    color: gray;
+    font-weight: 100;
+    font-family: sans-serif;
+    margin-top: -10px;
+    margin-left: 150px;
+}
+
+
+.card-13{
+    height: 180px;
+    width: 190px;
+    background-color: #FFF4CD;
+    position: absolute;
+    border-radius: 10px 10px 0px 0px;
+    top: 493px;
+    left: 840px;
+}
+.card-13 h1{
+    font-size: 10px;
+    font-family: sans-serif;
+    color: rgb(53, 50, 50);
+    margin-top: 10px;
+    margin-left: 10px;
+    font-weight: 100;
+}
+.card-13 h1 span{
+    color: gray;
+}
+.card-13 h2{
+    font-size: 13px;
+    margin-top: -20px;
+    color: red;
+    margin-left: 160px;
+}
+.card-13 img{
+    height: 100px;
+    margin-top: 20px;
+    margin-left: -10px;
+}
+.card-13 h3{
+    font-size: 10px;
+    top: 160px;
+    left: 10px;
+    color: gray;
+    font-family: sans-serif;
+    font-weight: 100;
+    position: absolute;
+}
+.card-13 h3 span{
+    color: purple;
+}
+.card-13 h4{
+    font-size: 10px;
+    color: gray;
+    font-weight: 100;
+    font-family: sans-serif;
+    bottom: 10px;
+    left: 150px;
+    position: absolute;
+}
+
+.side {
+    height: 600px;
+    position: relative;
+    top: -40px;
+    width: 190px;
+    background-color: white;
+}
+.side h1{
+    font-size: 50px;
+    margin-left: 10px;
+    color: black;
+    font-weight: 100;
+    margin-top: 10px;
+}
+.side h1 span{
+    color: orangered;
+}
+.side ul{
+    font-size: 15px;
+    color: gray;
+    list-style: none;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+.side h2{
+    font-size: 16px;
+    position: absolute;
+    left: 30px;
+    top: 590px;
+}
+
+.side h3{
+    font-size: 16px;
+    position: absolute;
+    left: 30px;
+    font-weight: 100;
+    top: 560px;
+
+}
+
+
+
+
+
+
